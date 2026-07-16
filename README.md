@@ -1,7 +1,7 @@
 # What Causes Performance Degradation in Cross-Subject EEG Classification? (IEEE International Conference on Systems, Man, and Cybernetics 2026)
 
 #### Authors: 
-#### [Yihe Wang*](https://github.com/YiheWang)(ywang145@charlotte.edu), [Taida Li*](https://github.com/iHateGetName)(tli14@charlotte.edu), 
+#### [Yihe Wang*](https://github.com/YiheWang)(ywang145@charlotte.edu), [Taida Li*](https://github.com/TrentLi056)(tli14@charlotte.edu), 
 #### [Yujun Yan](https://sites.google.com/umich.edu/yujunyan/home)(yujun.yan@dartmouth.edu), [Wenzhan Song](https://sensorweb.engr.uga.edu/index.php/song/)(wsong@uga.edu), [Xiang Zhang](http://xiangzhang.info/)(xiang.zhang@charlotte.edu)
 
 #### Paper Link: [Preprint](https://arxiv.org/abs/2410.03057)
