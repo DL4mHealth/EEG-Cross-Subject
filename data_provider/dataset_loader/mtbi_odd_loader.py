@@ -115,8 +115,12 @@ class MTBIODDLoader(Dataset):
             raise ValueError('Invalid evaluate_protocol. Please use independent or dependent.')
 
         self.X = normalize_batch_ts(self.X)
-        # self.y = self.y[:, [4, 2]]  # only keep [disease_id, subject_id] for mTBI-ODD
-        self.y = self.y[:, [1, 2]]  # only keep [stimulus_type, subject_id] for mTBI-ODD
+        if args.label_type == 'subject_id':
+            self.y = self.y[:, [2, 2]]  # only keep subject_id for subject ID discrimination
+            # subtract 1 as subject IDs start from 1, but we want labels to start from 0 for classification
+            self.y = self.y - 1
+        else:  # default to stimulus_type classification
+            self.y = self.y[:, [1, 2]]  # only keep [stimulus_type, subject_id] for mTBI-ODD
 
         self.max_seq_len = self.X.shape[1]
 

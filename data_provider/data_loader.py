@@ -14,7 +14,9 @@ from sklearn.model_selection import train_test_split
 from scipy.signal import resample
 
 from data_provider.dataset_loader.adftd_loader import ADFTDLoader
+from data_provider.dataset_loader.pd_rs_loader import PDRSLoader
 from data_provider.dataset_loader.mtbi_odd_loader import MTBIODDLoader
+from data_provider.dataset_loader.mmidb_loader import MMIDBLoader
 from data_provider.dataset_loader.aopd_loader import AOPDLoader
 
 
@@ -22,7 +24,9 @@ from data_provider.dataset_loader.aopd_loader import AOPDLoader
 data_folder_dict = {
     # should use the same name as the dataset folder
     'ADFTD': ADFTDLoader,
+    'PD-RS': PDRSLoader,  # resting-state subset of PD
     'mTBI-ODD': MTBIODDLoader,
+    'MMIDB': MMIDBLoader,
     'AOPD': AOPDLoader,
 }
 warnings.filterwarnings('ignore')

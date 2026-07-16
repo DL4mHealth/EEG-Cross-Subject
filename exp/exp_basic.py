@@ -1,13 +1,12 @@
 import os
 import torch
-from models import (Medformer, EEGConformer)
+from models import (EEGConformer)
 
 
 class Exp_Basic(object):
     def __init__(self, args):
         self.args = args
         self.model_dict = {
-            'Medformer': Medformer,
             'EEGConformer': EEGConformer,
         }
         self.device = self._acquire_device()

@@ -112,6 +112,13 @@ class ADFTDLoader(Dataset):
             raise ValueError('Invalid evaluate_protocol. Please use independent or dependent.')
 
         self.X = normalize_batch_ts(self.X)
+        if args.label_type == 'subject_id':
+            self.y = self.y[:, [1, 1]]  # only keep subject_id for subject ID discrimination
+            # subtract 1 as subject IDs start from 1, but we want labels to start from 0 for classification
+            self.y = self.y - 1
+        else:  # default to disease label for disease classification
+            pass
+
         self.max_seq_len = self.X.shape[1]
 
     def __getitem__(self, index):
