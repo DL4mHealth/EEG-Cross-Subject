@@ -2,7 +2,7 @@
 
 #### Authors: 
 #### [Yihe Wang*](https://github.com/YiheWang)(ywang145@charlotte.edu), [Taida Li*](https://github.com/TrentLi056)(tli14@charlotte.edu), 
-#### [Yujun Yan](https://sites.google.com/umich.edu/yujunyan/home)(yujun.yan@dartmouth.edu), [Wenzhan Song](https://sensorweb.engr.uga.edu/index.php/song/)(wsong@uga.edu), [Xiang Zhang](http://xiangzhang.info/)(xiang.zhang@charlotte.edu)
+#### [Yujun Yan], [Wenzhan Song], [Xiang Zhang](http://xiangzhang.info/)(xiang.zhang@charlotte.edu)
 
 #### Paper Link: [BMI@SMC 2026], [Preprint](https://arxiv.org/abs/2410.03057)
 
