@@ -1,10 +1,10 @@
-# What Causes Performance Degradation in Cross-Subject EEG Classification? (IEEE International Conference on Systems, Man, and Cybernetics 2026)
+# What Causes Performance Degradation in Cross-Subject EEG Classification?
 
 #### Authors: 
 #### [Yihe Wang*](https://github.com/YiheWang)(ywang145@charlotte.edu), [Taida Li*](https://github.com/TrentLi056)(tli14@charlotte.edu), 
 #### [Yujun Yan](https://sites.google.com/umich.edu/yujunyan/home)(yujun.yan@dartmouth.edu), [Wenzhan Song](https://sensorweb.engr.uga.edu/index.php/song/)(wsong@uga.edu), [Xiang Zhang](http://xiangzhang.info/)(xiang.zhang@charlotte.edu)
 
-#### Paper Link: [Preprint](https://arxiv.org/abs/2410.03057)
+#### Paper Link: [BMI@SMC 2026], [Preprint](https://arxiv.org/abs/2410.03057)
 
 ## Takeaway Message
 For performance degradation of cross-subject EEG classification, multi-class-per-subject (MCPS) EEG tasks
