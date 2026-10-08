@@ -1,4 +1,4 @@
-# What Causes Performance Degradation in Cross-Subject EEG Classification?
+# What Causes Performance Degradation in Cross-Subject EEG Classification? (IEEE SMC Workshop on Brain-Machine Interface Systems 2026, Best Paper Award)
 
 #### Authors: 
 #### [Yihe Wang*](https://github.com/YiheWang)(ywang145@charlotte.edu), [Taida Li*](https://github.com/TrentLi056)(tli14@charlotte.edu), Yujun Yan, Wenzhan Song, [Xiang Zhang](http://xiangzhang.info/)(xiang.zhang@charlotte.edu)
@@ -6,12 +6,12 @@
 #### Paper Link: [BMI@SMC 2026], [Preprint](https://arxiv.org/abs/2410.03057)
 
 ## Takeaway Message
-For performance degradation of cross-subject EEG classification, multi-class-per-subject (MCPS) EEG tasks
+For performance degradation in cross-subject EEG classification, multi-class-per-subject (MCPS) EEG tasks
 are mainly affected by **inter-subject variability**, whereas
 single-class-per-subject (SCPS) EEG tasks are largely influenced by
 **shortcut learning** based on subject-specific features.
 
-## Two types of EEG task
+## Two types of EEG tasks
 ![Two types of EEG task](figs/EEG_task.png)
 Fig. 1: In MCPS tasks, labels are
 assigned to samples and may vary across samples within a
