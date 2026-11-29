@@ -1,7 +1,6 @@
 # What Causes Performance Degradation in Cross-Subject EEG Classification? (IEEE SMC Workshop on Brain-Machine Interface Systems 2026, [Best Paper Award](https://www.ieeesmc.org/bmi/news-dates/))
 
-#### Authors:
-#### [Yihe Wang\*](https://github.com/YiheWang) (ywang145@charlotte.edu), [Taida Li\*](https://github.com/TrentLi056) (tli14@charlotte.edu), Yujun Yan, Wenzhan Song, [Xiang Zhang](http://xiangzhang.info/) (xiang.zhang@charlotte.edu)
+#### Authors: [Yihe Wang\*](https://github.com/YiheWang) (ywang145@charlotte.edu), [Taida Li\*](https://github.com/TrentLi056) (tli14@charlotte.edu), Yujun Yan, Wenzhan Song, [Xiang Zhang](http://xiangzhang.info/) (xiang.zhang@charlotte.edu)
 
 #### Paper Link: [BMI@SMC 2026](https://doi.org/10.1109/SMC63593.2026.11789264), [Preprint](https://arxiv.org/abs/2410.03057)
 
